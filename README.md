@@ -24,34 +24,28 @@ Run the following interactive script via SSH on your K1/Max/CR-10 SE/Ender 3 V3 
 
 #### Material Design Theme
 ```
-sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer.sh)"
+sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/PyCos/guppyscreen-probielodan/main/scripts/installer.sh)"
 ```
 
 #### Z-Bolt Theme (Only for the K1/Max)
 ```
-sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer.sh)" -s zbolt
-```
-
-### Install on a PI (Debian/Raspbian)
-Tested on a BTT Pad 7. Please install with care and make sure you're okay with resetting your setup if things break.
-```
-wget -O - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer-deb.sh | bash
+sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/PyCos/guppyscreen-probielodan/main/scripts/installer.sh)" -s zbolt
 ```
 
 ### Nightly Builds
 #### Material (Nightly)
 ```
-sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer.sh)" -s nightly
+sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/PyCos/guppyscreen-probielodan/main/scripts/installer.sh)" -s nightly
 ```
 
 #### Z-Bolt (Nightly)
 ```
-sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer.sh)" -s zbolt nightly
+sh -c "$(wget --no-check-certificate -qO - https://raw.githubusercontent.com/PyCos/guppyscreen-probielodan/main/scripts/installer.sh)" -s zbolt nightly
 ```
 
 #### Raspbian Variant (Nightly)
 ```
-wget -O - https://raw.githubusercontent.com/probielodan/guppyscreen/main/scripts/installer-deb.sh | bash -s nightly
+wget -O - https://raw.githubusercontent.com/PyCos/guppyscreen-probielodan/main/scripts/installer-deb.sh | bash -s nightly
 ```
 
 ## Uninstall
